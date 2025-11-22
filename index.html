@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./CSS/all.min.css">
+  <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+  <link rel="stylesheet" href="./CSS/style.css">
+  <title>Yummy</title>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <div class="sidebar-white d-flex flex-column justify-content-between align-items-center py-4">
+    <img src="./images/logo.png" class="w-100" alt="">
+    <i class="fa-solid fa-align-justify fa-2x toggle-icon open-icon"></i>
+    <i class="fa-solid fa-x fa-2x toggle-icon close-icon d-none"></i>
+    <div>
+      <i class="fa-solid fa-globe d-block"></i>
+      <i class="fa-solid fa-share-nodes"></i>
+    </div>
+  </div>
+  <!-- Sidebar Brown -->
+  <div class="sidebar-brown d-flex flex-column justify-content-between ps-3 py-3">
+    <ul class="navbar-nav nav-links list-unstyled">
+      <li class="nav-item"><a id="searchLink" class="nav-link" href="#">Search</a></li>
+      <li class="nav-item"><a id="categoriesLink" class="nav-link" href="#">Categories</a></li>
+      <li class="nav-item"><a id="areaLink" class="nav-link" href="#">Area</a></li>
+      <li class="nav-item"><a id="ingredientsLink" class="nav-link" href="#">Ingredients</a></li>
+      <li class="nav-item"><a id="contactLink" class="nav-link" href="#">Contact Us</a></li>
+    </ul>
+    <div class="nav-footer text-start">
+      <div class="icons mb-2">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-solid fa-globe"></i>
+      </div>
+      <div class="footer text-start">
+        <p>Copyright Â© 2019 All Rights Reserved.</p>
+      </div>
+    </div>
+  </div>
+  <!-- HOME SECTION -->
+  <section class="home-section bg-black d-block min-vh-100 pt-4">
+    <div class="container">
+      <div id="rowHomeData" class="row gy-4"></div>
+    </div>
+  </section>
+  <!-- DETAILS SECTION -->
+  <section class="details-section bg-black d-none min-vh-100 pt-5 text-white">
+    <div class="container">
+      <div id="rowDetailsData" class="row"></div>
+    </div>
+  </section>
+  <!-- SEARCH SECTION -->
+  <section class="search-section bg-black d-none min-vh-100 pt-4">
+    <div class="container">
+      <div class="row gy-3">
+        <div class="col-md-6">
+          <input id="searchNameInput" type="text" class="form-control bg-transparent text-white"
+            placeholder="Search By Name">
+        </div>
+        <div class="col-md-6">
+          <input id="searchLetterInput" type="text" class="form-control bg-transparent text-white"
+            placeholder="Search By First Letter">
+        </div>
+      </div>
+      <div class="row gy-4 mt-4" id="rowSearchResults"></div>
+      <div class="row gy-4 mt-4" id="rowSearchDetails"></div>
+    </div>
+  </section>
+  <!-- CATEGORY SECTION -->
+  <section class="category-section bg-black d-none min-vh-100 pt-4">
+    <div class="container">
+      <div class="row" id="rowCategories"></div>
+      <div class="row gy-4 mt-4" id="rowCategoryMeals"></div>
+      <div class="row gy-4 mt-4" id="rowCategoryDataIdMeals"></div>
+    </div>
+  </section>
+  <!-- AREA SECTION -->
+  <section class="area-section d-flex justify-content-center align-items-center text-center bg-black d-none min-vh-100">
+    <div class="container mt-5">
+      <div class="row gy-md-4 gy-3 text-white" id="rowAreaInputs">
+        <div class="col-md-3">
+          <div class="rounded-2 text-center cursor-pointer">
+            <i class="fa-solid fa-house-laptop fa-4x"></i>
+            <h3>British</h3>
+          </div>
+        </div>
+      </div>
+      <div class="row gy-4 mt-4" id="rowAreaMeals"></div>
+      <div class="row gy-4 mt-4" id="rowAreaDataIdMeals"></div>
+    </div>
+  </section>
+  <!-- ingredients SECTION -->
+  <section
+    class="ingredients-section d-flex justify-content-center align-items-center text-center bg-black d-none min-vh-100">
+    <div class="container mt-5">
+      <div class="row gy-md-4 gy-3 text-white" id="rowIngredientsInputs">
+        <div class="col-md-3">
+          <div class="rounded-2 text-center cursor-pointer">
+            
+          </div>
+        </div>
+      </div>
+      <div class="row gy-4 mt-4" id="rowIngredientsMeals"></div>
+      <div class="row gy-4 mt-4" id="rowIngredientsDataIdMeals"></div>
+    </div>
+  </section>
+  <!-- CONTACT SECTION -->
+  <section
+    class="contact-section d-flex justify-content-center align-items-center text-center bg-black d-none min-vh-100">
+    <div class="container">
+      <div class="row gy-md-4 gy-3" id="rowContactInputs">
+        <div class="col-md-6"><input id="nameInput" class="form-control bg-white text-black"
+            placeholder="Enter Your Name"><span class="alert alert-danger d-none">Special characters and numbers not
+            allowed</span></div>
+        <div class="col-md-6"><input id="emailInput" class="form-control bg-white text-black"
+            placeholder="Enter Your Email"><span class="alert alert-danger d-none">Email not valid</span></div>
+        <div class="col-md-6"><input id="phoneInput" class="form-control bg-white text-black"
+            placeholder="Enter Your Phone"><span class="alert alert-danger d-none">Enter valid Phone Number</span></div>
+        <div class="col-md-6"><input id="ageInput" class="form-control bg-white text-black"
+            placeholder="Enter Your Age"><span class="alert alert-danger d-none">Enter valid age</span></div>
+        <div class="col-md-6"><input id="passwordInput" type="password" class="form-control bg-white text-black"
+            placeholder="Enter Your Password"><span class="alert alert-danger d-none">Enter valid password</span></div>
+        <div class="col-md-6"><input id="repasswordInput" type="password" class="form-control bg-white text-black"
+            placeholder="Repassword"><span class="alert alert-danger d-none">Enter valid repassword</span></div>
+        <div class="d-flex justify-content-center"><button id="submitBtn" disabled
+            class="btn border-danger text-danger">Submit</button></div>
+      </div>
+    </div>
+  </section>
+   <!-- Spinner HTML -->
+  <div
+    class="spinner d-none justify-content-center align-items-center position-fixed top-0 start-0 w-100 h-100 bg-dark bg-opacity-50">
+    <span class="loader"></span>
+  </div>
+  <script src="./JS/bootstrap.bundle.min.js"></script>
+  <script type="module" src="./JS/main.js"></script>
+</body>
+</html>
